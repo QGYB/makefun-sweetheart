@@ -4,4 +4,4 @@
 
 ## Why this line works
 
-Shared words select names to recall.
+~630 compressed bytes. 26/26 local cases passed twice.
